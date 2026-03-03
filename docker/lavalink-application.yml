@@ -1,0 +1,17 @@
+spring:
+  cloud:
+    config:
+      enabled: false
+
+server:
+  port: 2333
+  address: 0.0.0.0
+
+lavalink:
+  server:
+    password: ${LAVALINK_PASSWORD:youshallnotpass}
+
+plugins:
+  lavasrc:
+    sources:
+      soundcloud: true

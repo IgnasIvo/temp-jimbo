@@ -1,0 +1,8 @@
+bot:
+  token: ${DISCORD_TOKEN:}
+  guildCommandSync: true
+
+lavalink:
+  httpUrl: http://127.0.0.1:2333
+  password: youshallnotpass
+  nodeName: local
